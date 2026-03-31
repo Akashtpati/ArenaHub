@@ -1,0 +1,39 @@
+spring:
+  application:
+    name: arenahub-core
+  datasource:
+    url: jdbc:postgresql://localhost:5432/arenahub
+    username: postgres
+    password: smartech
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
+
+jwt:
+  secret: dGhpc2lzYXZlcnlsb25nc2VjcmV0a2V5Zm9yand0Z2VuZXJhdGlvbndoaWNoaXNtb3JldGhhbjY0Y2hhcmFjdGVyc3RvZnVsZmlsbGhzNTEycmVxdWlyZW1lbnRz
+  expiration: 86400000
+
+spring.mail:
+  host: smtp.gmail.com
+  port: 587
+  username: akashadmin19@gmail.com
+  password: kustjjnndvxmphow
+  properties:
+    mail:
+      smtp:
+        auth: true
+        starttls:
+          enable: true
+
+eureka:
+  client:
+    serviceUrl:
+      defaultZone: http://localhost:8761/eureka/
